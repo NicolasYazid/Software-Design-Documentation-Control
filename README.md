@@ -245,3 +245,4 @@
 |-------|-------|--------|
 | 2026-12-02 | Índice | Se creó el índice a partir de la plantilla. Ningún punto aprobado. |
 | 2026-12-03 | 0.1.1 a 0.1.5 | **Aprobados.** Subsección 0.1 (Datos de portada). |
+| 2026-12-03 | 0.1 | Se corrigieron en el documento los datos de portada observados tras la aprobación. |
