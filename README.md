@@ -10,7 +10,7 @@
 
 | # | Sección | Aprobados | Total |
 |---|---------|:---------:|:-----:|
-| 0 | [Portada](#0-portada) | 0 | 6 |
+| 0 | [Portada](#0-portada) | 5 | 6 |
 | 1 | [Control y glosario](#1-control-y-glosario) | 0 | 8 |
 | 2 | [Drivers](#2-drivers) | 0 | 15 |
 | 3 | [Decisiones](#3-decisiones) | 0 | 3 |
@@ -19,7 +19,7 @@
 | 6 | [Vistas](#6-vistas) | 0 | 6 |
 | 7 | [Evaluación, trazabilidad y transición](#7-evaluación-trazabilidad-y-transición) | 0 | 7 |
 | 8 | [Anexos y cierre](#8-anexos-y-cierre) | 0 | 5 |
-| | **Total** | **0** | **63** |
+| | **Total** | **5** | **63** |
 
 ---
 
@@ -41,11 +41,11 @@
 ### 0.1 Datos de portada
 *Entrega: Primera y final*
 
-- [ ] **0.1.1** Proyecto
-- [ ] **0.1.2** Equipo e integrantes
-- [ ] **0.1.3** Versión del documento
-- [ ] **0.1.4** Entrega
-- [ ] **0.1.5** Fecha
+- [x] **0.1.1** Proyecto
+- [x] **0.1.2** Equipo e integrantes
+- [x] **0.1.3** Versión del documento
+- [x] **0.1.4** Entrega
+- [x] **0.1.5** Fecha
 
 ### 0.2 Índice del documento
 *Entrega: Primera y final*
@@ -244,3 +244,4 @@
 | Fecha | Punto | Cambio |
 |-------|-------|--------|
 | 2026-12-02 | Índice | Se creó el índice a partir de la plantilla. Ningún punto aprobado. |
+| 2026-12-03 | 0.1.1 a 0.1.5 | **Aprobados.** Subsección 0.1 (Datos de portada). |
