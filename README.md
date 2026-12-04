@@ -10,7 +10,7 @@
 
 | # | Sección | Aprobados | Total |
 |---|---------|:---------:|:-----:|
-| 0 | [Portada](#0-portada) | 5 | 6 |
+| 0 | [Portada](#0-portada) | 6 | 6 |
 | 1 | [Control y glosario](#1-control-y-glosario) | 7 | 8 |
 | 2 | [Drivers](#2-drivers) | 5 | 15 |
 | 3 | [Decisiones](#3-decisiones) | 0 | 3 |
@@ -19,7 +19,7 @@
 | 6 | [Vistas](#6-vistas) | 0 | 6 |
 | 7 | [Evaluación, trazabilidad y transición](#7-evaluación-trazabilidad-y-transición) | 0 | 7 |
 | 8 | [Anexos y cierre](#8-anexos-y-cierre) | 0 | 5 |
-| | **Total** | **17** | **63** |
+| | **Total** | **18** | **63** |
 
 ---
 
@@ -50,7 +50,7 @@
 ### 0.2 Índice del documento
 *Entrega: Primera y final*
 
-- 🟥 **0.2.1** Índice con las secciones y sus páginas
+- ✅ **0.2.1** Índice con las secciones y sus páginas
 
 ---
 
@@ -252,3 +252,4 @@
 | 2026-12-04 | 2.6.1 y 2.6.2 | **Aprobados.** La versión revisada tiene 16 ASR; la plantilla pide de 5 a 7. |
 | 2026-12-04 | Índice | Se cambiaron las marcas: ✅ aprobado y 🟥 pendiente. |
 | 2026-12-04 | 1.1.1 a 1.1.5 | **Aprobados.** Subsección 1.1 (Control e historial). La 1.4 sigue pendiente. |
+| 2026-12-04 | 0.2.1 | **Aprobado.** Índice del documento. Sección 0 completa. |
