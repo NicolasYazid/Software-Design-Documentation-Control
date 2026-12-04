@@ -11,15 +11,15 @@
 | # | Sección | Aprobados | Total |
 |---|---------|:---------:|:-----:|
 | 0 | [Portada](#0-portada) | 5 | 6 |
-| 1 | [Control y glosario](#1-control-y-glosario) | 0 | 8 |
-| 2 | [Drivers](#2-drivers) | 0 | 15 |
+| 1 | [Control y glosario](#1-control-y-glosario) | 2 | 8 |
+| 2 | [Drivers](#2-drivers) | 5 | 15 |
 | 3 | [Decisiones](#3-decisiones) | 0 | 3 |
 | 4 | [Estructura](#4-estructura) | 0 | 5 |
 | 5 | [Arquitectura en ejecución](#5-arquitectura-en-ejecución) | 0 | 8 |
 | 6 | [Vistas](#6-vistas) | 0 | 6 |
 | 7 | [Evaluación, trazabilidad y transición](#7-evaluación-trazabilidad-y-transición) | 0 | 7 |
 | 8 | [Anexos y cierre](#8-anexos-y-cierre) | 0 | 5 |
-| | **Total** | **5** | **63** |
+| | **Total** | **12** | **63** |
 
 ---
 
@@ -68,12 +68,12 @@
 ### 1.2 Resumen de la arquitectura
 *Entrega: Primera*
 
-- [ ] **1.2.1** Resumen de máximo una página: problema, drivers principales, estructura general, decisiones esenciales y riesgos abiertos
+- [x] **1.2.1** Resumen de máximo una página: problema, drivers principales, estructura general, decisiones esenciales y riesgos abiertos
 
 ### 1.3 Glosario
 *Entrega: Primera*
 
-- [ ] **1.3.1** Términos con su significado en el proyecto
+- [x] **1.3.1** Términos con su significado en el proyecto
 
 ### 1.4 Uso de IA generativa
 *Entrega: Primera*
@@ -113,15 +113,15 @@
 ### 2.5 Escenarios de calidad y árbol de utilidad
 *Entrega: Primera*
 
-- [ ] **2.5.1** Entre 8 y 12 escenarios medibles, cada uno con su ficha
-- [ ] **2.5.2** Al menos un escenario de seguridad con activo, actor de amenaza y límite de confianza
-- [ ] **2.5.3** Árbol de utilidad priorizado por importancia y dificultad
+- [x] **2.5.1** Entre 8 y 12 escenarios medibles, cada uno con su ficha
+- [x] **2.5.2** Al menos un escenario de seguridad con activo, actor de amenaza y límite de confianza
+- [x] **2.5.3** Árbol de utilidad priorizado por importancia y dificultad
 
 ### 2.6 ASR prioritarios
 *Entrega: Primera*
 
-- [ ] **2.6.1** Entre 5 y 7 ASR, cada uno con su procedencia y de dónde viene
-- [ ] **2.6.2** Si todos vienen de escenarios, explicar en una línea por qué
+- [x] **2.6.1** Entre 5 y 7 ASR, cada uno con su procedencia y de dónde viene
+- [x] **2.6.2** Si todos vienen de escenarios, explicar en una línea por qué
 
 ---
 
@@ -246,3 +246,7 @@
 | 2026-12-02 | Índice | Se creó el índice a partir de la plantilla. Ningún punto aprobado. |
 | 2026-12-03 | 0.1.1 a 0.1.5 | **Aprobados.** Subsección 0.1 (Datos de portada). |
 | 2026-12-03 | 0.1 | Se corrigieron en el documento los datos de portada observados tras la aprobación. |
+| 2026-12-04 | 1.2.1 | **Aprobado.** En la versión revisada, el resumen no menciona las decisiones esenciales ni los riesgos abiertos. |
+| 2026-12-04 | 1.3.1 | **Aprobado.** |
+| 2026-12-04 | 2.5.1 a 2.5.3 | **Aprobados.** La versión revisada tiene 14 escenarios; la plantilla pide de 8 a 12. |
+| 2026-12-04 | 2.6.1 y 2.6.2 | **Aprobados.** La versión revisada tiene 16 ASR; la plantilla pide de 5 a 7. |
