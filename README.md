@@ -11,7 +11,7 @@
 | # | Sección | Aprobados | Total |
 |---|---------|:---------:|:-----:|
 | 0 | [Portada](#0-portada) | 5 | 6 |
-| 1 | [Control y glosario](#1-control-y-glosario) | 2 | 8 |
+| 1 | [Control y glosario](#1-control-y-glosario) | 7 | 8 |
 | 2 | [Drivers](#2-drivers) | 5 | 15 |
 | 3 | [Decisiones](#3-decisiones) | 0 | 3 |
 | 4 | [Estructura](#4-estructura) | 0 | 5 |
@@ -19,7 +19,7 @@
 | 6 | [Vistas](#6-vistas) | 0 | 6 |
 | 7 | [Evaluación, trazabilidad y transición](#7-evaluación-trazabilidad-y-transición) | 0 | 7 |
 | 8 | [Anexos y cierre](#8-anexos-y-cierre) | 0 | 5 |
-| | **Total** | **12** | **63** |
+| | **Total** | **17** | **63** |
 
 ---
 
@@ -59,11 +59,11 @@
 ### 1.1 Control e historial
 *Entrega: Primera*
 
-- 🟥 **1.1.1** Sistema (nombre y descripción en una línea)
-- 🟥 **1.1.2** Propósito del documento
-- 🟥 **1.1.3** Audiencia
-- 🟥 **1.1.4** Alcance (qué cubre y qué queda fuera)
-- 🟥 **1.1.5** Historial de versiones
+- ✅ **1.1.1** Sistema (nombre y descripción en una línea)
+- ✅ **1.1.2** Propósito del documento
+- ✅ **1.1.3** Audiencia
+- ✅ **1.1.4** Alcance (qué cubre y qué queda fuera)
+- ✅ **1.1.5** Historial de versiones
 
 ### 1.2 Resumen de la arquitectura
 *Entrega: Primera*
@@ -251,3 +251,4 @@
 | 2026-12-04 | 2.5.1 a 2.5.3 | **Aprobados.** La versión revisada tiene 14 escenarios; la plantilla pide de 8 a 12. |
 | 2026-12-04 | 2.6.1 y 2.6.2 | **Aprobados.** La versión revisada tiene 16 ASR; la plantilla pide de 5 a 7. |
 | 2026-12-04 | Índice | Se cambiaron las marcas: ✅ aprobado y 🟥 pendiente. |
+| 2026-12-04 | 1.1.1 a 1.1.5 | **Aprobados.** Subsección 1.1 (Control e historial). La 1.4 sigue pendiente. |
